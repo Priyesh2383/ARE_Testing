@@ -1,0 +1,45 @@
+{
+  "next_id": 1005,
+  "incidents": [
+    {
+      "id": "INC1000",
+      "title": "VPN outage",
+      "description": "VPN is down for finance team",
+      "priority": "High",
+      "category": "Network",
+      "status": "New"
+    },
+    {
+      "id": "INC1001",
+      "title": "VPN outage",
+      "description": "VPN is down for finance team",
+      "priority": "High",
+      "category": "Network",
+      "status": "New"
+    },
+    {
+      "id": "INC1002",
+      "title": "Wifi not working on laptop",
+      "description": "Wifi is not working on my laptop. I am out of town so can't use office lan and need to deliver final project to customer urgently",
+      "priority": "High",
+      "category": "Network",
+      "status": "New"
+    },
+    {
+      "id": "INC1003",
+      "title": "Unable to send message on Teams to colleague",
+      "description": "Unable to send informal message to one of my colleagues",
+      "priority": "Low",
+      "category": "Communication",
+      "status": "New"
+    },
+    {
+      "id": "INC1004",
+      "title": "Testing",
+      "description": "No issue now, just testing.",
+      "priority": "Low",
+      "category": "",
+      "status": "New"
+    }
+  ]
+}
